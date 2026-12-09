@@ -33,7 +33,7 @@ writeFileSync(join(DIST, "sw.js"), sw);
 // 3. dados e estáticos
 cpSync(join(RAIZ, "dados"), join(DIST, "dados"), { recursive: true });
 cpSync(join(RAIZ, "tour"), join(DIST, "tour"), { recursive: true });
-for (const f of ["og.jpg"]) if (existsSync(join(RAIZ, f))) copyFileSync(join(RAIZ, f), join(DIST, f));
+for (const f of ["og.jpg", "og-tour.jpg", "favicon.svg", "apple-touch-icon.png"]) if (existsSync(join(RAIZ, f))) copyFileSync(join(RAIZ, f), join(DIST, f));
 
 const ant = statSync(join(RAIZ, "index.html")).size + ["app.css", "tour.css", "canto.css", "som.js", "tour.js", "tour-trampos.js", "app.js"].reduce((s, f) => s + statSync(join(RAIZ, f)).size, 0);
 const dep = statSync(join(DIST, "index.html")).size;
