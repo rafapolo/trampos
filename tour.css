@@ -1,0 +1,36 @@
+/* Moldura do tour. Troque as variáveis pelas cores e letras do site. */
+:root {
+  --tour-acento: #d9a441; --tour-papel: #efe6d2; --tour-fundo: #121211;
+  --tour-titulo: Georgia, serif; --tour-ui: system-ui, sans-serif;
+  --tour-faixa: clamp(56px, calc((100vh - 100vw / 2.39) / 2), 16vh);
+}
+body.em-tour { overflow: hidden; }
+#tour { position: fixed; inset: 0; z-index: 9000; pointer-events: none; }
+#tour[hidden], #tour-convite[hidden] { display: none; }
+#tour-trava { position: absolute; inset: 0; pointer-events: auto; touch-action: none; cursor: default; }
+#tour.saindo #tour-trava { pointer-events: none; }
+#tour-cima, #tour-baixo { position: absolute; left: 0; right: 0; height: var(--tour-faixa); background: #000; transform: scaleY(0); transition: transform 900ms cubic-bezier(.2,.7,.2,1); }
+#tour-cima { top: 0; transform-origin: top; }
+#tour-baixo { bottom: 0; transform-origin: bottom; }
+#tour.on #tour-cima, #tour.on #tour-baixo { transform: scaleY(1); }
+#tour-prog { position: absolute; left: 0; right: 0; bottom: var(--tour-faixa); height: 2px; background: rgba(255,255,255,.14); }
+#tour-prog i { display: block; height: 100%; background: var(--tour-acento); transform: scaleX(0); transform-origin: left; }
+#tour-resta { position: absolute; right: 12px; bottom: calc(var(--tour-faixa) + 6px); font: 12px ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; color: var(--tour-acento); }
+#tour-cap { position: absolute; left: 0; right: 0; bottom: var(--tour-faixa); padding: 70px max(8vw, 20px) 34px; text-align: center; background: linear-gradient(transparent, rgba(8,8,7,.72)); opacity: 0; transform: translateY(8px); transition: opacity 350ms, transform 500ms; }
+#tour-cap.on { opacity: 1; transform: none; }
+#tour-kicker { display: inline-block; margin-bottom: 12px; padding: 5px 12px; background: rgba(14,14,13,.78); border: 1px solid rgba(255,255,255,.18); border-radius: 4px; font: 600 clamp(11px, 1vw, 13px) var(--tour-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--tour-acento); }
+#tour-kicker:empty { display: none; }
+#tour-frase { display: block; max-width: 1100px; margin: 0 auto; font: 400 clamp(19px, 2.5vw, 36px)/1.24 var(--tour-titulo); color: #fff; text-shadow: 0 2px 14px rgba(0,0,0,.75), 0 0 2px rgba(0,0,0,.6); text-wrap: balance; }
+#tour-botoes { position: absolute; left: 16px; top: max(8px, calc(var(--tour-faixa) / 2 - 18px)); display: flex; gap: 8px; pointer-events: auto; }
+#tour-botoes button { min-width: 40px; min-height: 36px; padding: 5px 12px; font: 600 12px var(--tour-ui); background: rgba(0,0,0,.6); color: var(--tour-papel); border: 1px solid rgba(255,255,255,.28); border-radius: 999px; cursor: pointer; }
+#tour-botoes button[hidden] { display: none; }
+#tour-botoes button:focus-visible, #tour-convite button:focus-visible { outline: 2px solid var(--tour-acento); outline-offset: 2px; }
+#tour-som.mudo { opacity: .5; text-decoration: line-through; }
+#tour-prog, #tour-resta, #tour-botoes { transition: opacity 200ms; }
+#tour:not(.on) :is(#tour-prog, #tour-resta, #tour-botoes), #tour.saindo :is(#tour-prog, #tour-resta, #tour-botoes) { opacity: 0; pointer-events: none; }
+#tour.saindo #tour-cap { opacity: 0; transition: opacity 200ms; }
+#tour-convite { position: fixed; inset: 0; z-index: 9001; display: grid; place-content: center; justify-items: center; gap: 18px; background: rgba(10,10,9,.55); backdrop-filter: blur(2px); }
+#tour-comeca { padding: 16px 34px; font: 700 20px var(--tour-ui); color: var(--tour-fundo); background: var(--tour-acento); border: 0; border-radius: 999px; cursor: pointer; }
+#tour-sub { display: block; margin-top: 2px; font: 500 13px var(--tour-ui); opacity: .8; }
+#tour-explora { font: 500 14px var(--tour-ui); color: var(--tour-papel); background: none; border: 0; padding: 10px; text-decoration: underline; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { #tour *, #tour-cap { transition-duration: 1ms !important; } }

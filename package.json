@@ -1,0 +1,16 @@
+{
+  "name": "trampos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dados": "python3 pipeline/extrai.py && python3 pipeline/constroi.py && python3 pipeline/fatos.py",
+    "build": "bun scripts/build.js",
+    "dev": "bun scripts/serve.ts 8795 .",
+    "dist": "bun scripts/serve.ts 8796 dist",
+    "test": "bun test tour.test.ts"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "7.2.0",
+    "playwright": "1.62.0"
+  }
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>trampos · onde cada ocupação está no Brasil</title>
+<meta name="description" content="Escolha uma ocupação e veja no mapa os municípios do Brasil com mais trabalhadores nela, pela RAIS 2025.">
+<meta property="og:title" content="trampos · onde cada ocupação está no Brasil">
+<meta property="og:description" content="Escolha uma ocupação e veja no mapa os municípios do Brasil com mais trabalhadores nela, pela RAIS 2025.">
+<meta property="og:image" content="https://rafapolo.github.io/trampos/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23ff9a4d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="tour.css">
+<link rel="stylesheet" href="canto.css">
+</head>
+<body>
+<div id="mapa" aria-label="Mapa do Brasil com os municípios filtrados"></div>
+
+<div id="canto">
+  <button type="button" id="btTour" hidden aria-label="Tour de 2 minutos">▶ Tour</button>
+  <button type="button" id="btNotas" aria-controls="sobre">Sobre</button>
+  <button type="button" id="btSom" class="mudo" aria-label="Som do mapa (M)" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="onda" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="corta" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+</div>
+
+<div id="legenda"><span class="ponto"></span> <span id="leg-txt">carregando…</span></div>
+
+<aside id="painel">
+  <h1>trampos</h1>
+  <p class="sub">onde cada ocupação está no Brasil · RAIS <span id="ano">2025</span></p>
+
+  <label id="cat-rot">Categoria</label>
+  <ul id="cat" class="lista" role="listbox" tabindex="0" aria-labelledby="cat-rot"></ul>
+
+  <label for="busca">Ocupação</label>
+  <input id="busca" type="search" placeholder="buscar ocupação ou código CBO…  ↑↓" autocomplete="off" aria-controls="ocup">
+  <ul id="ocup" class="lista" role="listbox" tabindex="0" aria-label="Ocupação"></ul>
+  <p id="oficial"></p>
+
+  <div class="linha">
+    <span class="rot">Contar</span>
+    <div class="modo" role="group" aria-label="Medida">
+      <button id="med-m" class="ativo" aria-pressed="true" title="Média dos vínculos ativos em cada mês: inclui o trabalho de safra">média do ano</button>
+      <button id="med-d" aria-pressed="false" title="Vínculos ativos no último dia do ano">em 31/12</button>
+    </div>
+  </div>
+  <div class="linha">
+    <span class="rot">Limite</span>
+    <div class="modo" role="group" aria-label="Modo do limite">
+      <button id="modo-n" class="ativo" aria-pressed="true">nº</button>
+      <button id="modo-p" aria-pressed="false">concentração (QL)</button>
+    </div>
+  </div>
+  <div class="linha">
+    <label for="x" id="x-rot">municípios com ≥</label>
+    <input id="x" type="number" min="0" step="any" value="2500">
+    <span id="x-un">trabalhadores</span>
+  </div>
+  <div class="linha" id="piso-linha" hidden>
+    <label for="piso">e pelo menos</label>
+    <input id="piso" type="number" min="1" step="1" value="100">
+    <span>trabalhadores</span>
+  </div>
+
+  <p id="resumo"></p>
+  <p id="aviso" hidden></p>
+  <div id="faixas"><span class="f cinza"></span>abaixo <span class="f f1"></span>1–2× o limite <span class="f f2"></span>2–5× <span class="f f3"></span>5×+</div>
+  <div id="ranking"></div>
+
+  <details id="sobre">
+    <summary>Sobre</summary>
+    <p>Vínculos de emprego formal ativos em 31/12/2025 na RAIS (Relação Anual de Informações Sociais, Ministério do Trabalho e Emprego), por ocupação da CBO 2002. Categoria é o subgrupo principal da CBO.</p>
+    <p><b>Concentração (QL, quociente locacional)</b>: a parte dos vínculos formais do município que está na ocupação, dividida pela mesma parte no Brasil. QL 3 = a ocupação pesa 3 vezes mais ali do que na média do país. O piso de trabalhadores evita que cidades com pouquíssimos vínculos dominem o mapa.</p>
+    <p><b>Média do ano</b>: média dos vínculos ativos em cada mês de 2025. Pega o trabalho de safra (café, laranja, cana), que em 31/12 já acabou: em Patrocínio (MG), o trabalhador da cultura de café passa de 335 em 31/12 para 640 na média do ano. <b>Em 31/12</b> é o estoque oficial da RAIS.</p>
+    <p>A RAIS só cobre emprego formal com carteira ou estatutário. Produtor e dono, como "cafeicultor", quase não aparecem: quem trabalha na lavoura costuma estar em "trabalhador da cultura de café" ou "trabalhador agropecuário em geral".</p>
+    <p>Cada vínculo conta no município do estabelecimento que o declarou, que nem sempre é onde a pessoa trabalha (órgãos públicos e terceirizadas costumam declarar na sede). Fica de fora o trabalho informal e o autônomo.</p>
+    <p>Os pontos são sorteados dentro do município: mostram quantidade, não endereço. 3.066 vínculos sem município e Boa Esperança do Norte (MT), criado em 2023 e ainda sem contorno no mapa, ficam fora dos pontos.</p>
+  </details>
+</aside>
+
+<div id="ficha" hidden></div>
+<div id="rotulos"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="som.js"></script>
+<script src="tour.js"></script>
+<script src="tour-trampos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

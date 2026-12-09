@@ -1,0 +1,13 @@
+/* ▶ Tour e ♪ no canto de cima (molde: electra e petroleo). Liga depois do plataforma.css da platonizar, que dá a
+   base do canto (#canto, Sobre, PT|EN, 44 px no celular) e as variáveis --vidro --rule --ink --ink3 --fundo --accent. */
+#btTour { border: 1px solid var(--accent); background: var(--vidro); color: var(--accent); padding: 0 12px; }
+#btSom { width: var(--ctl); padding: 0; display: grid; place-items: center; border: 1px solid var(--accent); background: var(--vidro); color: var(--accent); }
+#btSom[hidden] { display: none; }
+#btSom svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#btSom .corta, #btSom.mudo .onda { display: none; }
+#btSom.mudo .corta { display: inline; }
+#btSom.mudo { border-color: var(--rule); color: var(--ink3); }
+@media (hover: hover) { #btTour:hover { background: var(--accent); color: var(--fundo); } }
+
+/* filme puro: durante o tour só o mapa e a moldura */
+body.em-tour #canto, body.em-tour #notas, body.em-tour .maplibregl-ctrl-bottom-right { display: none !important; }

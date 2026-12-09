@@ -1,0 +1,823 @@
+{"cbo": "111105", "curto": "Senador"}
+{"cbo": "111110", "curto": "Deputado federal"}
+{"cbo": "111115", "curto": "Deputado estadual e distrital"}
+{"cbo": "111120", "curto": "Vereador"}
+{"cbo": "111205", "curto": "Presidente da República"}
+{"cbo": "111210", "curto": "Vice-presidente da República"}
+{"cbo": "111215", "curto": "Ministro de Estado"}
+{"cbo": "111220", "curto": "Secretário-executivo"}
+{"cbo": "111225", "curto": "Membro superior do Executivo"}
+{"cbo": "111230", "curto": "Governador de estado"}
+{"cbo": "111235", "curto": "Governador do Distrito Federal"}
+{"cbo": "111240", "curto": "Vice-governador de estado"}
+{"cbo": "111245", "curto": "Vice-governador do Distrito Federal"}
+{"cbo": "111250", "curto": "Prefeito"}
+{"cbo": "111255", "curto": "Vice-prefeito"}
+{"cbo": "111305", "curto": "Ministro do STF"}
+{"cbo": "111310", "curto": "Ministro do STJ"}
+{"cbo": "111315", "curto": "Ministro do STM"}
+{"cbo": "111320", "curto": "Ministro do TST"}
+{"cbo": "111325", "curto": "Juiz de direito"}
+{"cbo": "111330", "curto": "Juiz federal"}
+{"cbo": "111335", "curto": "Juiz auditor federal (Justiça Militar)"}
+{"cbo": "111340", "curto": "Juiz auditor estadual (Justiça Militar)"}
+{"cbo": "111345", "curto": "Juiz do trabalho"}
+{"cbo": "111405", "curto": "Dirigente do serviço público federal"}
+{"cbo": "111410", "curto": "Dirigente do serviço público estadual"}
+{"cbo": "111415", "curto": "Dirigente do serviço público municipal"}
+{"cbo": "111505", "curto": "Especialista em políticas públicas"}
+{"cbo": "111510", "curto": "Analista de planejamento e orçamento"}
+{"cbo": "113005", "curto": "Cacique"}
+{"cbo": "113010", "curto": "Líder de comunidade caiçara"}
+{"cbo": "113015", "curto": "Líder quilombola"}
+{"cbo": "114105", "curto": "Dirigente de partido político"}
+{"cbo": "114205", "curto": "Dirigente de entidade de trabalhadores"}
+{"cbo": "114210", "curto": "Dirigente de entidade patronal"}
+{"cbo": "114305", "curto": "Dirigente de organização religiosa"}
+{"cbo": "114405", "curto": "Dirigente de ONG sem fins lucrativos"}
+{"cbo": "122745", "curto": "Diretor de mercado de capitais"}
+{"cbo": "122750", "curto": "Diretor de recuperação de créditos"}
+{"cbo": "122755", "curto": "Diretor de riscos de mercado"}
+{"cbo": "123105", "curto": "Diretor administrativo"}
+{"cbo": "123110", "curto": "Diretor administrativo e financeiro"}
+{"cbo": "123115", "curto": "Diretor financeiro"}
+{"cbo": "123205", "curto": "Diretor de recursos humanos"}
+{"cbo": "123210", "curto": "Diretor de relações de trabalho"}
+{"cbo": "123305", "curto": "Diretor comercial"}
+{"cbo": "123310", "curto": "Diretor de marketing"}
+{"cbo": "123405", "curto": "Diretor de suprimentos"}
+{"cbo": "123410", "curto": "Diretor de suprimentos (setor público)"}
+{"cbo": "123605", "curto": "Diretor de TI"}
+{"cbo": "123705", "curto": "Diretor de P&D e inovação"}
+{"cbo": "123805", "curto": "Diretor de manutenção"}
+{"cbo": "141105", "curto": "Gerente de produção aquícola"}
+{"cbo": "141110", "curto": "Gerente de produção florestal"}
+{"cbo": "141115", "curto": "Gerente de produção agropecuária"}
+{"cbo": "141120", "curto": "Gerente de produção pesqueira"}
+{"cbo": "141205", "curto": "Gerente de produção e operações"}
+{"cbo": "141305", "curto": "Gerente de obras da construção"}
+{"cbo": "141405", "curto": "Comerciante atacadista"}
+{"cbo": "141410", "curto": "Comerciante varejista"}
+{"cbo": "141415", "curto": "Gerente de loja e supermercado"}
+{"cbo": "141420", "curto": "Gerente de assistência técnica"}
+{"cbo": "141505", "curto": "Gerente de hotel"}
+{"cbo": "141510", "curto": "Gerente de restaurante"}
+{"cbo": "141515", "curto": "Gerente de bar"}
+{"cbo": "141520", "curto": "Gerente de pensão"}
+{"cbo": "141525", "curto": "Gerente de turismo"}
+{"cbo": "141605", "curto": "Gerente de transportes"}
+{"cbo": "141610", "curto": "Gerente de correios e telecomunicações"}
+{"cbo": "141615", "curto": "Gerente de logística"}
+{"cbo": "141705", "curto": "Gerente de produtos bancários"}
+{"cbo": "141710", "curto": "Gerente de agência bancária"}
+{"cbo": "141715", "curto": "Gerente de câmbio e comércio exterior"}
+{"cbo": "141720", "curto": "Gerente de crédito e cobrança"}
+{"cbo": "141725", "curto": "Gerente de crédito imobiliário"}
+{"cbo": "141730", "curto": "Gerente de crédito rural"}
+{"cbo": "141735", "curto": "Gerente de recuperação de crédito"}
+{"cbo": "131105", "curto": "Diretor de serviços culturais"}
+{"cbo": "131110", "curto": "Diretor de serviços sociais"}
+{"cbo": "131115", "curto": "Gerente de serviços culturais"}
+{"cbo": "131120", "curto": "Gerente de serviços sociais"}
+{"cbo": "131205", "curto": "Diretor de serviços de saúde"}
+{"cbo": "131210", "curto": "Gerente de serviços de saúde"}
+{"cbo": "131215", "curto": "Tecnólogo em gestão hospitalar"}
+{"cbo": "131220", "curto": "Gerontólogo"}
+{"cbo": "131225", "curto": "Sanitarista"}
+{"cbo": "131305", "curto": "Diretor de escola privada"}
+{"cbo": "131310", "curto": "Diretor de escola pública"}
+{"cbo": "131315", "curto": "Gerente de escola privada"}
+{"cbo": "131320", "curto": "Gerente de escola pública"}
+{"cbo": "141805", "curto": "Gerente de administração de aeroporto"}
+{"cbo": "141810", "curto": "Gerente de empresa aérea"}
+{"cbo": "141815", "curto": "Gerente de operações de aeroporto"}
+{"cbo": "141820", "curto": "Gerente de operações de carga"}
+{"cbo": "141825", "curto": "Gerente de segurança da aviação civil"}
+{"cbo": "141830", "curto": "Gerente de segurança operacional"}
+{"cbo": "142105", "curto": "Gerente administrativo"}
+{"cbo": "142110", "curto": "Gerente de riscos"}
+{"cbo": "142115", "curto": "Gerente financeiro"}
+{"cbo": "142120", "curto": "Tecnólogo em gestão adm.-financeira"}
+{"cbo": "142125", "curto": "Analista de compliance"}
+{"cbo": "142130", "curto": "Analista de riscos"}
+{"cbo": "142135", "curto": "Oficial de proteção de dados"}
+{"cbo": "142140", "curto": "Profissional de facilities"}
+{"cbo": "142205", "curto": "Gerente de recursos humanos"}
+{"cbo": "142210", "curto": "Gerente de departamento pessoal"}
+{"cbo": "142305", "curto": "Gerente comercial"}
+{"cbo": "142310", "curto": "Gerente de comunicação"}
+{"cbo": "142315", "curto": "Gerente de marketing"}
+{"cbo": "142320", "curto": "Gerente de vendas"}
+{"cbo": "142325", "curto": "Relações públicas"}
+{"cbo": "142330", "curto": "Analista de negócios"}
+{"cbo": "142335", "curto": "Analista de pesquisa de mercado"}
+{"cbo": "142340", "curto": "Ouvidor"}
+{"cbo": "142345", "curto": "Relações institucionais e governamentais"}
+{"cbo": "121005", "curto": "Diretor de planejamento"}
+{"cbo": "121010", "curto": "Diretor geral de empresa"}
+{"cbo": "122105", "curto": "Diretor de produção agropecuária"}
+{"cbo": "122110", "curto": "Diretor de produção aquícola"}
+{"cbo": "122115", "curto": "Diretor de produção florestal"}
+{"cbo": "122120", "curto": "Diretor de produção pesqueira"}
+{"cbo": "122205", "curto": "Diretor de produção industrial"}
+{"cbo": "122305", "curto": "Diretor de obras"}
+{"cbo": "122405", "curto": "Diretor de operações comerciais"}
+{"cbo": "122505", "curto": "Diretor de produção de alimentação"}
+{"cbo": "122510", "curto": "Diretor de hotel"}
+{"cbo": "122515", "curto": "Diretor de produção de turismo"}
+{"cbo": "122520", "curto": "Turismólogo"}
+{"cbo": "122605", "curto": "Diretor de operações dos correios"}
+{"cbo": "122610", "curto": "Diretor de operações de armazenamento"}
+{"cbo": "122615", "curto": "Diretor de telecomunicações"}
+{"cbo": "122620", "curto": "Diretor de operações de transporte"}
+{"cbo": "122705", "curto": "Diretor comercial financeiro"}
+{"cbo": "122710", "curto": "Diretor de produtos bancários"}
+{"cbo": "122715", "curto": "Diretor de crédito rural"}
+{"cbo": "122720", "curto": "Diretor de câmbio e comércio exterior"}
+{"cbo": "122725", "curto": "Diretor de compliance"}
+{"cbo": "122730", "curto": "Diretor de crédito"}
+{"cbo": "122735", "curto": "Diretor de crédito imobiliário"}
+{"cbo": "122740", "curto": "Diretor de leasing"}
+{"cbo": "201105", "curto": "Bioengenheiro"}
+{"cbo": "201110", "curto": "Biotecnologista"}
+{"cbo": "201115", "curto": "Geneticista"}
+{"cbo": "201205", "curto": "Pesquisador em metrologia"}
+{"cbo": "201210", "curto": "Especialista em calibrações"}
+{"cbo": "201215", "curto": "Especialista em ensaios"}
+{"cbo": "201220", "curto": "Especialista em instrumentação"}
+{"cbo": "201225", "curto": "Especialista em materiais de referência"}
+{"cbo": "202105", "curto": "Engenheiro mecatrônico"}
+{"cbo": "202110", "curto": "Engenheiro de controle e automação"}
+{"cbo": "202115", "curto": "Tecnólogo em mecatrônica"}
+{"cbo": "202120", "curto": "Tecnólogo em automação industrial"}
+{"cbo": "203005", "curto": "Pesquisador em biologia ambiental"}
+{"cbo": "203010", "curto": "Pesquisador em biologia animal"}
+{"cbo": "203015", "curto": "Pesquisador em microbiologia"}
+{"cbo": "203020", "curto": "Pesquisador em biologia humana"}
+{"cbo": "203025", "curto": "Pesquisador em biologia vegetal"}
+{"cbo": "203105", "curto": "Pesquisador em computação"}
+{"cbo": "203110", "curto": "Pesquisador em ciências da terra"}
+{"cbo": "203115", "curto": "Pesquisador em física"}
+{"cbo": "203120", "curto": "Pesquisador em matemática"}
+{"cbo": "203125", "curto": "Pesquisador em química"}
+{"cbo": "203205", "curto": "Pesquisador em engenharia civil"}
+{"cbo": "203210", "curto": "Pesquisador em engenharia"}
+{"cbo": "203215", "curto": "Pesquisador em engenharia elétrica"}
+{"cbo": "203220", "curto": "Pesquisador de engenharia mecânica"}
+{"cbo": "203225", "curto": "Pesquisador de engenharia metalúrgica"}
+{"cbo": "203230", "curto": "Pesquisador de engenharia química"}
+{"cbo": "203305", "curto": "Pesquisador de clínica médica"}
+{"cbo": "203310", "curto": "Pesquisador de medicina básica"}
+{"cbo": "203315", "curto": "Pesquisador de medicina veterinária"}
+{"cbo": "203320", "curto": "Pesquisador em saúde coletiva"}
+{"cbo": "203405", "curto": "Pesquisador em agronomia"}
+{"cbo": "203410", "curto": "Pesquisador em pesca e aquicultura"}
+{"cbo": "203415", "curto": "Pesquisador em zootecnia"}
+{"cbo": "203420", "curto": "Pesquisador em ciências florestais"}
+{"cbo": "203505", "curto": "Pesquisador em ciências sociais"}
+{"cbo": "203510", "curto": "Pesquisador em economia"}
+{"cbo": "203515", "curto": "Pesquisador em educação"}
+{"cbo": "203520", "curto": "Pesquisador em história"}
+{"cbo": "203525", "curto": "Pesquisador em psicologia"}
+{"cbo": "204105", "curto": "Perito criminal"}
+{"cbo": "204110", "curto": "Perito judicial"}
+{"cbo": "142350", "curto": "Relações internacionais"}
+{"cbo": "142355", "curto": "Analista de e-commerce"}
+{"cbo": "142360", "curto": "Sucesso do cliente"}
+{"cbo": "142365", "curto": "Experiência do cliente"}
+{"cbo": "142405", "curto": "Gerente de compras"}
+{"cbo": "142410", "curto": "Gerente de cadeia de suprimentos"}
+{"cbo": "142415", "curto": "Gerente de almoxarifado"}
+{"cbo": "142505", "curto": "Gerente de infraestrutura de TI"}
+{"cbo": "142510", "curto": "Gerente de desenvolvimento de sistemas"}
+{"cbo": "142515", "curto": "Gerente de operações de TI"}
+{"cbo": "142520", "curto": "Gerente de projetos de TI"}
+{"cbo": "142525", "curto": "Gerente de segurança da informação"}
+{"cbo": "142530", "curto": "Gerente de suporte técnico de TI"}
+{"cbo": "142535", "curto": "Tecnólogo em gestão de TI"}
+{"cbo": "142605", "curto": "Gerente de P&D e inovação"}
+{"cbo": "142610", "curto": "Especialista em criação de cigarros"}
+{"cbo": "142705", "curto": "Gerente de projetos de manutenção"}
+{"cbo": "142710", "curto": "Tecnólogo em sistemas biomédicos"}
+{"cbo": "213125", "curto": "Físico (estatística e matemática)"}
+{"cbo": "213130", "curto": "Físico de fluidos"}
+{"cbo": "213135", "curto": "Físico de instrumentação"}
+{"cbo": "213145", "curto": "Físico de materiais"}
+{"cbo": "213150", "curto": "Físico médico"}
+{"cbo": "213155", "curto": "Físico nuclear"}
+{"cbo": "213160", "curto": "Físico de óptica"}
+{"cbo": "213165", "curto": "Físico de partículas"}
+{"cbo": "213170", "curto": "Físico de plasma"}
+{"cbo": "213175", "curto": "Físico térmico"}
+{"cbo": "213205", "curto": "Químico"}
+{"cbo": "213210", "curto": "Químico industrial"}
+{"cbo": "213215", "curto": "Tecnólogo em processos químicos"}
+{"cbo": "213305", "curto": "Astrônomo"}
+{"cbo": "213310", "curto": "Geofísico espacial"}
+{"cbo": "213315", "curto": "Meteorologista"}
+{"cbo": "213405", "curto": "Geólogo"}
+{"cbo": "213410", "curto": "Geólogo de engenharia"}
+{"cbo": "213415", "curto": "Geofísico"}
+{"cbo": "213420", "curto": "Geoquímico"}
+{"cbo": "213425", "curto": "Hidrogeólogo"}
+{"cbo": "213430", "curto": "Paleontólogo"}
+{"cbo": "213435", "curto": "Petrógrafo"}
+{"cbo": "213440", "curto": "Oceanógrafo"}
+{"cbo": "214005", "curto": "Engenheiro ambiental"}
+{"cbo": "211105", "curto": "Atuário"}
+{"cbo": "211110", "curto": "Pesquisa operacional"}
+{"cbo": "211115", "curto": "Matemático"}
+{"cbo": "211120", "curto": "Matemático aplicado"}
+{"cbo": "211205", "curto": "Estatístico"}
+{"cbo": "211210", "curto": "Estatístico aplicado"}
+{"cbo": "211215", "curto": "Estatístico teórico"}
+{"cbo": "211220", "curto": "Cientista de dados"}
+{"cbo": "212205", "curto": "Engenheiro de aplicativos"}
+{"cbo": "212210", "curto": "Engenheiro de equipamentos"}
+{"cbo": "212215", "curto": "Engenheiro de sistemas operacionais"}
+{"cbo": "212305", "curto": "Administrador de banco de dados"}
+{"cbo": "212310", "curto": "Administrador de redes"}
+{"cbo": "212315", "curto": "Administrador de sistemas operacionais"}
+{"cbo": "212320", "curto": "Administrador de segurança da informação"}
+{"cbo": "212405", "curto": "Analista de desenvolvimento de sistemas"}
+{"cbo": "212410", "curto": "Analista de redes e comunicação"}
+{"cbo": "212415", "curto": "Analista de sistemas de automação"}
+{"cbo": "212420", "curto": "Analista de suporte"}
+{"cbo": "212425", "curto": "Arquiteto de soluções de TI"}
+{"cbo": "212430", "curto": "Analista de testes de TI"}
+{"cbo": "213105", "curto": "Físico"}
+{"cbo": "213110", "curto": "Físico (acústica)"}
+{"cbo": "213115", "curto": "Físico (atômica e molecular)"}
+{"cbo": "213120", "curto": "Físico (cosmologia)"}
+{"cbo": "214010", "curto": "Tecnólogo em meio ambiente"}
+{"cbo": "214105", "curto": "Arquiteto de edificações"}
+{"cbo": "214110", "curto": "Arquiteto de interiores"}
+{"cbo": "214115", "curto": "Arquiteto de patrimônio"}
+{"cbo": "214120", "curto": "Arquiteto paisagista"}
+{"cbo": "214125", "curto": "Arquiteto urbanista"}
+{"cbo": "214130", "curto": "Urbanista"}
+{"cbo": "214205", "curto": "Engenheiro civil"}
+{"cbo": "214210", "curto": "Engenheiro de aeroportos"}
+{"cbo": "214215", "curto": "Engenheiro de edificações"}
+{"cbo": "214220", "curto": "Engenheiro de estruturas metálicas"}
+{"cbo": "214225", "curto": "Engenheiro de ferrovias e metrôs"}
+{"cbo": "214230", "curto": "Engenheiro geotécnico"}
+{"cbo": "214235", "curto": "Engenheiro de hidrologia"}
+{"cbo": "214240", "curto": "Engenheiro de hidráulica"}
+{"cbo": "214245", "curto": "Engenheiro de pontes e viadutos"}
+{"cbo": "214250", "curto": "Engenheiro de portos e vias navegáveis"}
+{"cbo": "214255", "curto": "Engenheiro de rodovias"}
+{"cbo": "214260", "curto": "Engenheiro de saneamento"}
+{"cbo": "214265", "curto": "Engenheiro de túneis"}
+{"cbo": "214270", "curto": "Engenheiro de transportes e trânsito"}
+{"cbo": "214280", "curto": "Tecnólogo em construção civil"}
+{"cbo": "214305", "curto": "Engenheiro eletricista"}
+{"cbo": "214310", "curto": "Engenheiro eletrônico"}
+{"cbo": "214315", "curto": "Engenheiro eletricista de manutenção"}
+{"cbo": "223260", "curto": "Dentista radiologista"}
+{"cbo": "223264", "curto": "Dentista reabilitador oral"}
+{"cbo": "223268", "curto": "Dentista bucomaxilofacial"}
+{"cbo": "223272", "curto": "Dentista de saúde coletiva"}
+{"cbo": "223276", "curto": "Dentista do trabalho"}
+{"cbo": "223280", "curto": "Dentista de dentística"}
+{"cbo": "223284", "curto": "Dentista de ATM e dor orofacial"}
+{"cbo": "223288", "curto": "Dentista para pacientes especiais"}
+{"cbo": "223293", "curto": "Dentista da saúde da família"}
+{"cbo": "223305", "curto": "Médico veterinário"}
+{"cbo": "223310", "curto": "Zootecnista"}
+{"cbo": "223405", "curto": "Farmacêutico"}
+{"cbo": "223415", "curto": "Farmacêutico analista clínico"}
+{"cbo": "223420", "curto": "Farmacêutico de alimentos"}
+{"cbo": "223425", "curto": "Farmacêutico de práticas integrativas"}
+{"cbo": "223430", "curto": "Farmacêutico em saúde pública"}
+{"cbo": "223435", "curto": "Farmacêutico industrial"}
+{"cbo": "223440", "curto": "Farmacêutico toxicologista"}
+{"cbo": "223445", "curto": "Farmacêutico hospitalar e clínico"}
+{"cbo": "223505", "curto": "Enfermeiro"}
+{"cbo": "223510", "curto": "Enfermeiro auditor"}
+{"cbo": "223515", "curto": "Enfermeiro de bordo"}
+{"cbo": "223520", "curto": "Enfermeiro de centro cirúrgico"}
+{"cbo": "223525", "curto": "Enfermeiro de terapia intensiva"}
+{"cbo": "223530", "curto": "Enfermeiro do trabalho"}
+{"cbo": "214945", "curto": "Engenheiro de logística"}
+{"cbo": "214950", "curto": "Ergonomista"}
+{"cbo": "215105", "curto": "Agente de manobra e docagem"}
+{"cbo": "215110", "curto": "Capitão de manobra"}
+{"cbo": "215115", "curto": "Comandante da marinha mercante"}
+{"cbo": "215120", "curto": "Coordenador de combate à poluição"}
+{"cbo": "215125", "curto": "Imediato da marinha mercante"}
+{"cbo": "215130", "curto": "Inspetor de terminal"}
+{"cbo": "215135", "curto": "Inspetor naval"}
+{"cbo": "215140", "curto": "Oficial de quarto de navegação"}
+{"cbo": "215145", "curto": "Prático de portos"}
+{"cbo": "215150", "curto": "Vistoriador naval"}
+{"cbo": "215205", "curto": "Oficial superior de máquinas"}
+{"cbo": "215210", "curto": "Primeiro oficial de máquinas"}
+{"cbo": "215215", "curto": "Segundo oficial de máquinas"}
+{"cbo": "215220", "curto": "Superintendente técnico aquaviário"}
+{"cbo": "215305", "curto": "Piloto de aeronaves"}
+{"cbo": "215310", "curto": "Piloto de ensaios em voo"}
+{"cbo": "215315", "curto": "Instrutor de voo"}
+{"cbo": "214535", "curto": "Tecnólogo sucroalcooleiro"}
+{"cbo": "214540", "curto": "Engenheiro têxtil"}
+{"cbo": "214605", "curto": "Engenheiro de materiais"}
+{"cbo": "214610", "curto": "Engenheiro metalurgista"}
+{"cbo": "214615", "curto": "Tecnólogo em metalurgia"}
+{"cbo": "214705", "curto": "Engenheiro de minas"}
+{"cbo": "214710", "curto": "Engenheiro de minas (beneficiamento)"}
+{"cbo": "214715", "curto": "Engenheiro de minas (céu aberto)"}
+{"cbo": "214720", "curto": "Engenheiro de minas (subterrânea)"}
+{"cbo": "214725", "curto": "Engenheiro de minas (pesquisa)"}
+{"cbo": "214730", "curto": "Engenheiro de minas (planejamento)"}
+{"cbo": "214735", "curto": "Engenheiro de minas (processo)"}
+{"cbo": "214740", "curto": "Engenheiro de minas (projeto)"}
+{"cbo": "214745", "curto": "Tecnólogo em petróleo e gás"}
+{"cbo": "214750", "curto": "Tecnólogo em rochas ornamentais"}
+{"cbo": "214805", "curto": "Engenheiro agrimensor"}
+{"cbo": "214810", "curto": "Engenheiro cartógrafo"}
+{"cbo": "214905", "curto": "Engenheiro de produção"}
+{"cbo": "214910", "curto": "Engenheiro de controle de qualidade"}
+{"cbo": "214915", "curto": "Engenheiro de segurança do trabalho"}
+{"cbo": "214920", "curto": "Engenheiro de riscos"}
+{"cbo": "214925", "curto": "Engenheiro de tempos e movimentos"}
+{"cbo": "214930", "curto": "Tecnólogo em produção industrial"}
+{"cbo": "214935", "curto": "Tecnólogo em segurança do trabalho"}
+{"cbo": "214940", "curto": "Higienista ocupacional"}
+{"cbo": "223535", "curto": "Enfermeiro nefrologista"}
+{"cbo": "223540", "curto": "Enfermeiro neonatologista"}
+{"cbo": "223545", "curto": "Enfermeiro obstétrico"}
+{"cbo": "223550", "curto": "Enfermeiro psiquiátrico"}
+{"cbo": "223555", "curto": "Enfermeiro pediátrico"}
+{"cbo": "223560", "curto": "Enfermeiro sanitarista"}
+{"cbo": "223565", "curto": "Enfermeiro da saúde da família"}
+{"cbo": "223570", "curto": "Perfusionista"}
+{"cbo": "223575", "curto": "Obstetriz"}
+{"cbo": "223580", "curto": "Enfermeiro estomaterapeuta"}
+{"cbo": "223585", "curto": "Enfermeiro forense"}
+{"cbo": "223605", "curto": "Fisioterapeuta geral"}
+{"cbo": "223625", "curto": "Fisioterapeuta respiratório"}
+{"cbo": "223630", "curto": "Fisioterapeuta neurofuncional"}
+{"cbo": "223635", "curto": "Fisioterapeuta traumato-ortopédico"}
+{"cbo": "223640", "curto": "Fisioterapeuta osteopata"}
+{"cbo": "223645", "curto": "Fisioterapeuta quiropraxista"}
+{"cbo": "223650", "curto": "Fisioterapeuta acupunturista"}
+{"cbo": "223655", "curto": "Fisioterapeuta esportivo"}
+{"cbo": "223660", "curto": "Fisioterapeuta do trabalho"}
+{"cbo": "223705", "curto": "Dietista"}
+{"cbo": "223710", "curto": "Nutricionista"}
+{"cbo": "223810", "curto": "Fonoaudiólogo geral"}
+{"cbo": "223815", "curto": "Fonoaudiólogo educacional"}
+{"cbo": "223820", "curto": "Fonoaudiólogo em audiologia"}
+{"cbo": "225340", "curto": "Médico hemoterapeuta"}
+{"cbo": "225350", "curto": "Médico neurofisiologista"}
+{"cbo": "225355", "curto": "Radiologista intervencionista"}
+{"cbo": "226105", "curto": "Quiropraxista"}
+{"cbo": "226110", "curto": "Osteopata"}
+{"cbo": "226305", "curto": "Musicoterapeuta"}
+{"cbo": "226310", "curto": "Arteterapeuta"}
+{"cbo": "226315", "curto": "Equoterapeuta"}
+{"cbo": "226320", "curto": "Naturólogo"}
+{"cbo": "225203", "curto": "Cirurgião vascular"}
+{"cbo": "225210", "curto": "Cirurgião cardiovascular"}
+{"cbo": "225215", "curto": "Cirurgião de cabeça e pescoço"}
+{"cbo": "225220", "curto": "Cirurgião do aparelho digestivo"}
+{"cbo": "225225", "curto": "Cirurgião geral"}
+{"cbo": "225230", "curto": "Cirurgião pediátrico"}
+{"cbo": "225235", "curto": "Cirurgião plástico"}
+{"cbo": "225240", "curto": "Cirurgião torácico"}
+{"cbo": "225250", "curto": "Ginecologista e obstetra"}
+{"cbo": "225255", "curto": "Mastologista"}
+{"cbo": "225260", "curto": "Neurocirurgião"}
+{"cbo": "225265", "curto": "Oftalmologista"}
+{"cbo": "225270", "curto": "Ortopedista e traumatologista"}
+{"cbo": "225275", "curto": "Otorrinolaringologista"}
+{"cbo": "225280", "curto": "Coloproctologista"}
+{"cbo": "225285", "curto": "Urologista"}
+{"cbo": "225290", "curto": "Cancerologista cirúrgico"}
+{"cbo": "225295", "curto": "Cirurgião da mão"}
+{"cbo": "225305", "curto": "Citopatologista"}
+{"cbo": "225310", "curto": "Endoscopista"}
+{"cbo": "225315", "curto": "Médico de medicina nuclear"}
+{"cbo": "225320", "curto": "Radiologista e diagnóstico por imagem"}
+{"cbo": "225325", "curto": "Patologista"}
+{"cbo": "225330", "curto": "Radioterapeuta"}
+{"cbo": "225335", "curto": "Patologista clínico"}
+{"cbo": "223825", "curto": "Fonoaudiólogo em disfagia"}
+{"cbo": "223830", "curto": "Fonoaudiólogo em linguagem"}
+{"cbo": "223835", "curto": "Fonoaudiólogo em motricidade orofacial"}
+{"cbo": "223840", "curto": "Fonoaudiólogo em saúde coletiva"}
+{"cbo": "223845", "curto": "Fonoaudiólogo em voz"}
+{"cbo": "223905", "curto": "Terapeuta ocupacional"}
+{"cbo": "223910", "curto": "Ortoptista"}
+{"cbo": "223915", "curto": "Psicomotricista"}
+{"cbo": "224105", "curto": "Avaliador físico"}
+{"cbo": "224110", "curto": "Ludomotricista"}
+{"cbo": "224115", "curto": "Preparador de atleta"}
+{"cbo": "224120", "curto": "Preparador físico"}
+{"cbo": "224125", "curto": "Técnico desportivo (exceto futebol)"}
+{"cbo": "224130", "curto": "Técnico de laboratório desportivo"}
+{"cbo": "224135", "curto": "Treinador de futebol"}
+{"cbo": "224140", "curto": "Profissional de educação física na saúde"}
+{"cbo": "225103", "curto": "Médico infectologista"}
+{"cbo": "225105", "curto": "Médico acupunturista"}
+{"cbo": "225106", "curto": "Médico legista"}
+{"cbo": "225109", "curto": "Médico nefrologista"}
+{"cbo": "225110", "curto": "Médico alergista e imunologista"}
+{"cbo": "225112", "curto": "Médico neurologista"}
+{"cbo": "225115", "curto": "Médico angiologista"}
+{"cbo": "225118", "curto": "Médico nutrólogo"}
+{"cbo": "225120", "curto": "Médico cardiologista"}
+{"cbo": "221105", "curto": "Biólogo"}
+{"cbo": "221110", "curto": "Biólogo ambiental"}
+{"cbo": "221115", "curto": "Biólogo da saúde"}
+{"cbo": "221205", "curto": "Biomédico"}
+{"cbo": "222105", "curto": "Engenheiro agrícola"}
+{"cbo": "222110", "curto": "Engenheiro agrônomo"}
+{"cbo": "222115", "curto": "Engenheiro de pesca"}
+{"cbo": "222120", "curto": "Engenheiro florestal"}
+{"cbo": "222125", "curto": "Tecnólogo em agronegócio"}
+{"cbo": "222205", "curto": "Engenheiro de alimentos"}
+{"cbo": "222215", "curto": "Tecnólogo em alimentos"}
+{"cbo": "223204", "curto": "Dentista auditor"}
+{"cbo": "223208", "curto": "Dentista clínico geral"}
+{"cbo": "223212", "curto": "Dentista de canal"}
+{"cbo": "223216", "curto": "Dentista epidemiologista"}
+{"cbo": "223220", "curto": "Dentista estomatologista"}
+{"cbo": "223224", "curto": "Dentista de implantes"}
+{"cbo": "223228", "curto": "Dentista de idosos"}
+{"cbo": "223232", "curto": "Dentista de odontologia legal"}
+{"cbo": "223236", "curto": "Dentista de crianças"}
+{"cbo": "223240", "curto": "Dentista ortopedista e ortodontista"}
+{"cbo": "223244", "curto": "Dentista patologista bucal"}
+{"cbo": "223248", "curto": "Dentista periodontista"}
+{"cbo": "223252", "curto": "Dentista de prótese bucomaxilofacial"}
+{"cbo": "223256", "curto": "Dentista de prótese dentária"}
+{"cbo": "234405", "curto": "Professor de biologia (ensino superior)"}
+{"cbo": "234410", "curto": "Professor de educação física (superior)"}
+{"cbo": "234415", "curto": "Professor de enfermagem (superior)"}
+{"cbo": "234420", "curto": "Professor de farmácia e bioquímica"}
+{"cbo": "234425", "curto": "Professor de fisioterapia"}
+{"cbo": "234430", "curto": "Professor de fonoaudiologia"}
+{"cbo": "234435", "curto": "Professor de medicina"}
+{"cbo": "234440", "curto": "Professor de veterinária"}
+{"cbo": "234445", "curto": "Professor de nutrição"}
+{"cbo": "234450", "curto": "Professor de odontologia"}
+{"cbo": "234455", "curto": "Professor de terapia ocupacional"}
+{"cbo": "234460", "curto": "Professor de zootecnia (superior)"}
+{"cbo": "234505", "curto": "Professor de didática (superior)"}
+{"cbo": "234510", "curto": "Professor de orientação educacional"}
+{"cbo": "234515", "curto": "Professor de pesquisa educacional"}
+{"cbo": "234520", "curto": "Professor de prática de ensino"}
+{"cbo": "234604", "curto": "Professor de alemão"}
+{"cbo": "234608", "curto": "Professor de italiano"}
+{"cbo": "234612", "curto": "Professor de francês"}
+{"cbo": "234616", "curto": "Professor de inglês"}
+{"cbo": "234620", "curto": "Professor de espanhol"}
+{"cbo": "234624", "curto": "Professor de português"}
+{"cbo": "234628", "curto": "Professor de literatura brasileira"}
+{"cbo": "234632", "curto": "Professor de literatura portuguesa"}
+{"cbo": "234636", "curto": "Professor de literatura alemã"}
+{"cbo": "234640", "curto": "Professor de literatura comparada"}
+{"cbo": "234644", "curto": "Professor de literatura espanhola"}
+{"cbo": "234648", "curto": "Professor de literatura francesa"}
+{"cbo": "234652", "curto": "Professor de literatura inglesa"}
+{"cbo": "234656", "curto": "Professor de literatura italiana"}
+{"cbo": "234660", "curto": "Professor de literaturas modernas"}
+{"cbo": "234664", "curto": "Professor de outras línguas"}
+{"cbo": "234668", "curto": "Professor de línguas estrangeiras"}
+{"cbo": "234672", "curto": "Professor de linguística"}
+{"cbo": "234676", "curto": "Professor de filologia e crítica textual"}
+{"cbo": "234680", "curto": "Professor de semiótica"}
+{"cbo": "234684", "curto": "Professor de teoria da literatura"}
+{"cbo": "234689", "curto": "Professor de Libras"}
+{"cbo": "234705", "curto": "Professor de antropologia"}
+{"cbo": "234710", "curto": "Professor de arquivologia"}
+{"cbo": "234715", "curto": "Professor de biblioteconomia"}
+{"cbo": "234720", "curto": "Professor de ciência política"}
+{"cbo": "234725", "curto": "Professor de comunicação social"}
+{"cbo": "234730", "curto": "Professor de direito"}
+{"cbo": "234735", "curto": "Professor de filosofia"}
+{"cbo": "234740", "curto": "Professor de geografia"}
+{"cbo": "234745", "curto": "Professor de história"}
+{"cbo": "234750", "curto": "Professor de jornalismo"}
+{"cbo": "234755", "curto": "Professor de museologia"}
+{"cbo": "234760", "curto": "Professor de psicologia"}
+{"cbo": "214320", "curto": "Engenheiro eletricista de projetos"}
+{"cbo": "214325", "curto": "Engenheiro eletrônico de manutenção"}
+{"cbo": "214330", "curto": "Engenheiro eletrônico de projetos"}
+{"cbo": "214335", "curto": "Engenheiro de manutenção de telecom"}
+{"cbo": "214340", "curto": "Engenheiro de telecomunicações"}
+{"cbo": "214345", "curto": "Engenheiro projetista de telecom"}
+{"cbo": "214350", "curto": "Engenheiro de redes de comunicação"}
+{"cbo": "214360", "curto": "Tecnólogo em eletricidade"}
+{"cbo": "214365", "curto": "Tecnólogo em eletrônica"}
+{"cbo": "214370", "curto": "Tecnólogo em telecomunicações"}
+{"cbo": "214375", "curto": "Engenheiro de energia"}
+{"cbo": "214380", "curto": "Engenheiro biomédico"}
+{"cbo": "214405", "curto": "Engenheiro mecânico"}
+{"cbo": "214410", "curto": "Engenheiro mecânico automotivo"}
+{"cbo": "214415", "curto": "Engenheiro mecânico (energia nuclear)"}
+{"cbo": "214420", "curto": "Engenheiro mecânico industrial"}
+{"cbo": "214425", "curto": "Engenheiro aeronáutico"}
+{"cbo": "214430", "curto": "Engenheiro naval"}
+{"cbo": "214435", "curto": "Tecnólogo em fabricação mecânica"}
+{"cbo": "214505", "curto": "Engenheiro químico"}
+{"cbo": "214510", "curto": "Engenheiro químico (indústria química)"}
+{"cbo": "214515", "curto": "Engenheiro químico (mineração)"}
+{"cbo": "214520", "curto": "Engenheiro químico (papel e celulose)"}
+{"cbo": "214525", "curto": "Engenheiro químico (petróleo e borracha)"}
+{"cbo": "214530", "curto": "Engenheiro químico (meio ambiente)"}
+{"cbo": "225121", "curto": "Médico oncologista"}
+{"cbo": "225122", "curto": "Oncologista pediátrico"}
+{"cbo": "225124", "curto": "Pediatra"}
+{"cbo": "225125", "curto": "Médico clínico"}
+{"cbo": "225127", "curto": "Pneumologista"}
+{"cbo": "225130", "curto": "Médico de família"}
+{"cbo": "225133", "curto": "Psiquiatra"}
+{"cbo": "225135", "curto": "Dermatologista"}
+{"cbo": "225136", "curto": "Reumatologista"}
+{"cbo": "225139", "curto": "Médico em medicina preventiva"}
+{"cbo": "225140", "curto": "Médico do trabalho"}
+{"cbo": "225142", "curto": "Médico da saúde da família"}
+{"cbo": "225145", "curto": "Médico do tráfego"}
+{"cbo": "225148", "curto": "Médico anatomopatologista"}
+{"cbo": "225150", "curto": "Médico intensivista"}
+{"cbo": "225151", "curto": "Anestesista"}
+{"cbo": "225154", "curto": "Médico antroposófico"}
+{"cbo": "225155", "curto": "Endocrinologista"}
+{"cbo": "225160", "curto": "Médico fisiatra"}
+{"cbo": "225165", "curto": "Gastroenterologista"}
+{"cbo": "225170", "curto": "Médico generalista"}
+{"cbo": "225175", "curto": "Médico geneticista"}
+{"cbo": "225180", "curto": "Geriatra"}
+{"cbo": "225185", "curto": "Hematologista"}
+{"cbo": "225195", "curto": "Médico homeopata"}
+{"cbo": "242210", "curto": "Procurador de justiça"}
+{"cbo": "242215", "curto": "Procurador de justiça militar"}
+{"cbo": "242220", "curto": "Procurador do trabalho"}
+{"cbo": "242225", "curto": "Procurador regional da República"}
+{"cbo": "242230", "curto": "Procurador regional do trabalho"}
+{"cbo": "242235", "curto": "Promotor de justiça"}
+{"cbo": "242240", "curto": "Subprocurador-geral da justiça militar"}
+{"cbo": "242245", "curto": "Subprocurador-geral da República"}
+{"cbo": "242250", "curto": "Subprocurador-geral do trabalho"}
+{"cbo": "242305", "curto": "Delegado de polícia"}
+{"cbo": "242405", "curto": "Defensor público"}
+{"cbo": "242410", "curto": "Procurador da assistência judiciária"}
+{"cbo": "242905", "curto": "Oficial de inteligência"}
+{"cbo": "242910", "curto": "Oficial técnico de inteligência"}
+{"cbo": "251105", "curto": "Antropólogo"}
+{"cbo": "251110", "curto": "Arqueólogo"}
+{"cbo": "251115", "curto": "Cientista político"}
+{"cbo": "251120", "curto": "Sociólogo"}
+{"cbo": "251205", "curto": "Economista"}
+{"cbo": "251210", "curto": "Economista agroindustrial"}
+{"cbo": "251215", "curto": "Economista financeiro"}
+{"cbo": "251220", "curto": "Economista industrial"}
+{"cbo": "251225", "curto": "Economista do setor público"}
+{"cbo": "251230", "curto": "Economista ambiental"}
+{"cbo": "251235", "curto": "Economista regional e urbano"}
+{"cbo": "251305", "curto": "Geógrafo"}
+{"cbo": "251405", "curto": "Filósofo"}
+{"cbo": "251505", "curto": "Psicólogo educacional"}
+{"cbo": "251510", "curto": "Psicólogo clínico"}
+{"cbo": "251515", "curto": "Psicólogo do esporte"}
+{"cbo": "251520", "curto": "Psicólogo hospitalar"}
+{"cbo": "251525", "curto": "Psicólogo jurídico"}
+{"cbo": "251530", "curto": "Psicólogo social"}
+{"cbo": "251535", "curto": "Psicólogo do trânsito"}
+{"cbo": "251540", "curto": "Psicólogo do trabalho"}
+{"cbo": "251545", "curto": "Neuropsicólogo"}
+{"cbo": "251550", "curto": "Psicanalista"}
+{"cbo": "251555", "curto": "Psicólogo acupunturista"}
+{"cbo": "251605", "curto": "Assistente social"}
+{"cbo": "241005", "curto": "Advogado"}
+{"cbo": "241010", "curto": "Advogado de empresa"}
+{"cbo": "241015", "curto": "Advogado de direito civil"}
+{"cbo": "241020", "curto": "Advogado de direito público"}
+{"cbo": "241025", "curto": "Advogado de direito penal"}
+{"cbo": "241030", "curto": "Advogado de áreas especiais"}
+{"cbo": "241035", "curto": "Advogado trabalhista"}
+{"cbo": "241040", "curto": "Consultor jurídico"}
+{"cbo": "241205", "curto": "Advogado da União"}
+{"cbo": "241210", "curto": "Procurador autárquico"}
+{"cbo": "241215", "curto": "Procurador da Fazenda Nacional"}
+{"cbo": "241220", "curto": "Procurador do Estado"}
+{"cbo": "241225", "curto": "Procurador do Município"}
+{"cbo": "241230", "curto": "Procurador federal"}
+{"cbo": "241235", "curto": "Procurador fundacional"}
+{"cbo": "241305", "curto": "Oficial de contratos marítimos"}
+{"cbo": "241310", "curto": "Oficial de registro de pessoas jurídicas"}
+{"cbo": "241315", "curto": "Oficial de registro de pessoas naturais"}
+{"cbo": "241320", "curto": "Oficial de registro de distribuições"}
+{"cbo": "241325", "curto": "Oficial de registro de imóveis"}
+{"cbo": "241330", "curto": "Oficial de títulos e documentos"}
+{"cbo": "241335", "curto": "Tabelião de notas"}
+{"cbo": "241340", "curto": "Tabelião de protestos"}
+{"cbo": "241405", "curto": "Conselheiro julgador"}
+{"cbo": "242205", "curto": "Procurador da República"}
+{"cbo": "234765", "curto": "Professor de serviço social"}
+{"cbo": "234770", "curto": "Professor de sociologia"}
+{"cbo": "234805", "curto": "Professor de economia"}
+{"cbo": "234810", "curto": "Professor de administração"}
+{"cbo": "234815", "curto": "Professor de contabilidade"}
+{"cbo": "234905", "curto": "Professor de artes do espetáculo"}
+{"cbo": "234910", "curto": "Professor de artes visuais"}
+{"cbo": "234915", "curto": "Professor de música"}
+{"cbo": "239205", "curto": "Professor de alunos surdos"}
+{"cbo": "239210", "curto": "Professor de deficientes físicos"}
+{"cbo": "239215", "curto": "Professor de deficientes mentais"}
+{"cbo": "239220", "curto": "Professor de deficientes múltiplos"}
+{"cbo": "239225", "curto": "Professor de deficientes visuais"}
+{"cbo": "239405", "curto": "Coordenador pedagógico"}
+{"cbo": "239410", "curto": "Orientador educacional"}
+{"cbo": "239415", "curto": "Pedagogo"}
+{"cbo": "239420", "curto": "Professor de recursos audiovisuais"}
+{"cbo": "239425", "curto": "Psicopedagogo"}
+{"cbo": "239430", "curto": "Supervisor de ensino"}
+{"cbo": "239435", "curto": "Designer educacional"}
+{"cbo": "239440", "curto": "Neuropsicopedagogo clínico"}
+{"cbo": "239445", "curto": "Neuropsicopedagogo institucional"}
+{"cbo": "232170", "curto": "Professor de sociologia (ensino médio)"}
+{"cbo": "233105", "curto": "Professor de educação ambiental"}
+{"cbo": "233110", "curto": "Professor de desenho técnico"}
+{"cbo": "233115", "curto": "Professor de técnicas agrícolas"}
+{"cbo": "233120", "curto": "Professor de técnicas comerciais"}
+{"cbo": "233125", "curto": "Professor de técnicas de enfermagem"}
+{"cbo": "233130", "curto": "Professor de técnicas industriais"}
+{"cbo": "233135", "curto": "Professor de cálculo técnico"}
+{"cbo": "233205", "curto": "Instrutor de treinamento agropecuário"}
+{"cbo": "233210", "curto": "Instrutor de treinamento industrial"}
+{"cbo": "233215", "curto": "Instrutor de treinamento comercial"}
+{"cbo": "233220", "curto": "Instrutor de aprendizagem agroflorestal"}
+{"cbo": "233225", "curto": "Instrutor de aprendizagem em serviços"}
+{"cbo": "234105", "curto": "Professor de matemática aplicada"}
+{"cbo": "234110", "curto": "Professor de matemática pura"}
+{"cbo": "234115", "curto": "Professor de estatística"}
+{"cbo": "234120", "curto": "Professor de computação"}
+{"cbo": "234125", "curto": "Professor de pesquisa operacional"}
+{"cbo": "234205", "curto": "Professor de física"}
+{"cbo": "234210", "curto": "Professor de química"}
+{"cbo": "234215", "curto": "Professor de astronomia"}
+{"cbo": "234305", "curto": "Professor de arquitetura"}
+{"cbo": "234310", "curto": "Professor de engenharia"}
+{"cbo": "234315", "curto": "Professor de geofísica"}
+{"cbo": "234320", "curto": "Professor de geologia"}
+{"cbo": "253110", "curto": "Redator de publicidade"}
+{"cbo": "253115", "curto": "Publicitário"}
+{"cbo": "253120", "curto": "Diretor de mídia"}
+{"cbo": "253125", "curto": "Diretor de arte"}
+{"cbo": "253130", "curto": "Diretor de criação"}
+{"cbo": "253135", "curto": "Diretor de contas"}
+{"cbo": "253140", "curto": "Agenciador de propaganda"}
+{"cbo": "253205", "curto": "Gerente de captação de fundos"}
+{"cbo": "253210", "curto": "Gerente de clientes especiais"}
+{"cbo": "253215", "curto": "Gerente de contas PF e PJ"}
+{"cbo": "253220", "curto": "Gerente de grandes contas"}
+{"cbo": "253225", "curto": "Operador de negócios"}
+{"cbo": "253305", "curto": "Corretor de valores e ativos"}
+{"cbo": "253405", "curto": "Analista de mídias sociais"}
+{"cbo": "253410", "curto": "Influenciador digital"}
+{"cbo": "254105", "curto": "Auditor-fiscal da Receita Federal"}
+{"cbo": "254110", "curto": "Técnico da Receita Federal"}
+{"cbo": "254205", "curto": "Auditor-fiscal da Previdência Social"}
+{"cbo": "254305", "curto": "Auditor-fiscal do trabalho"}
+{"cbo": "254310", "curto": "Agente de higiene e segurança"}
+{"cbo": "254405", "curto": "Fiscal de tributos estadual"}
+{"cbo": "254410", "curto": "Fiscal de tributos municipal"}
+{"cbo": "254415", "curto": "Técnico de tributos estadual"}
+{"cbo": "254420", "curto": "Técnico de tributos municipal"}
+{"cbo": "254505", "curto": "Fiscal de atividades urbanas"}
+{"cbo": "261605", "curto": "Editor de jornal"}
+{"cbo": "261610", "curto": "Editor de livro"}
+{"cbo": "261615", "curto": "Editor de mídia eletrônica"}
+{"cbo": "261620", "curto": "Editor de revista"}
+{"cbo": "261625", "curto": "Editor de revista científica"}
+{"cbo": "261705", "curto": "Âncora de audiovisual"}
+{"cbo": "261710", "curto": "Comentarista de audiovisual"}
+{"cbo": "261715", "curto": "Locutor de audiovisual"}
+{"cbo": "261720", "curto": "Locutor publicitário"}
+{"cbo": "261730", "curto": "Repórter de audiovisual"}
+{"cbo": "261805", "curto": "Fotógrafo"}
+{"cbo": "261810", "curto": "Fotógrafo publicitário"}
+{"cbo": "261815", "curto": "Fotógrafo retratista"}
+{"cbo": "261820", "curto": "Repórter fotográfico"}
+{"cbo": "261905", "curto": "Continuísta"}
+{"cbo": "261910", "curto": "Assistente de direção"}
+{"cbo": "262105", "curto": "Produtor cultural"}
+{"cbo": "262110", "curto": "Produtor cinematográfico"}
+{"cbo": "262115", "curto": "Produtor de rádio"}
+{"cbo": "262120", "curto": "Produtor de teatro"}
+{"cbo": "262125", "curto": "Produtor de televisão"}
+{"cbo": "262130", "curto": "Tecnólogo em fonografia"}
+{"cbo": "262135", "curto": "Tecnólogo em audiovisual"}
+{"cbo": "262205", "curto": "Diretor de cinema"}
+{"cbo": "262210", "curto": "Diretor de programas de rádio"}
+{"cbo": "261105", "curto": "Arquivista de jornalismo"}
+{"cbo": "261110", "curto": "Assessor de imprensa"}
+{"cbo": "261115", "curto": "Diretor de redação"}
+{"cbo": "261120", "curto": "Editor"}
+{"cbo": "261125", "curto": "Jornalista"}
+{"cbo": "261130", "curto": "Produtor de texto"}
+{"cbo": "261135", "curto": "Repórter de jornal impresso"}
+{"cbo": "261140", "curto": "Revisor de texto"}
+{"cbo": "261205", "curto": "Bibliotecário"}
+{"cbo": "261210", "curto": "Documentalista"}
+{"cbo": "261215", "curto": "Analista de informações"}
+{"cbo": "261305", "curto": "Arquivista"}
+{"cbo": "261310", "curto": "Museólogo"}
+{"cbo": "261405", "curto": "Filólogo"}
+{"cbo": "261410", "curto": "Intérprete"}
+{"cbo": "261415", "curto": "Linguista"}
+{"cbo": "261420", "curto": "Tradutor"}
+{"cbo": "261425", "curto": "Intérprete de Libras"}
+{"cbo": "261430", "curto": "Audiodescritor"}
+{"cbo": "261505", "curto": "Autor-roteirista"}
+{"cbo": "261510", "curto": "Crítico"}
+{"cbo": "261515", "curto": "Escritor de ficção"}
+{"cbo": "261520", "curto": "Escritor de não ficção"}
+{"cbo": "261525", "curto": "Poeta"}
+{"cbo": "261530", "curto": "Redator de textos técnicos"}
+{"cbo": "262815", "curto": "Coreógrafo"}
+{"cbo": "262820", "curto": "Dramaturgo de dança"}
+{"cbo": "262825", "curto": "Ensaiador de dança"}
+{"cbo": "262830", "curto": "Professor de dança"}
+{"cbo": "262905", "curto": "Decorador de interiores"}
+{"cbo": "263105", "curto": "Ministro religioso"}
+{"cbo": "263110", "curto": "Missionário"}
+{"cbo": "263115", "curto": "Teólogo"}
+{"cbo": "251610", "curto": "Economista doméstico"}
+{"cbo": "252105", "curto": "Administrador"}
+{"cbo": "252205", "curto": "Auditor contábil"}
+{"cbo": "252210", "curto": "Contador"}
+{"cbo": "252215", "curto": "Perito contábil"}
+{"cbo": "252305", "curto": "Secretário executivo"}
+{"cbo": "252310", "curto": "Secretário bilíngue"}
+{"cbo": "252315", "curto": "Secretário trilíngue"}
+{"cbo": "252320", "curto": "Secretário escolar"}
+{"cbo": "252405", "curto": "Analista de recursos humanos"}
+{"cbo": "252505", "curto": "Gestor de fundos e carteiras"}
+{"cbo": "252510", "curto": "Analista de câmbio"}
+{"cbo": "252515", "curto": "Analista de cobrança"}
+{"cbo": "252525", "curto": "Analista de crédito"}
+{"cbo": "252530", "curto": "Analista de crédito rural"}
+{"cbo": "252535", "curto": "Analista de leasing"}
+{"cbo": "252540", "curto": "Analista de produtos bancários"}
+{"cbo": "252545", "curto": "Analista financeiro"}
+{"cbo": "252550", "curto": "Relações com investidores"}
+{"cbo": "252605", "curto": "Gestor de segurança"}
+{"cbo": "252705", "curto": "Analista de controle da produção"}
+{"cbo": "252710", "curto": "Analista de planejamento de materiais"}
+{"cbo": "252715", "curto": "Analista de logística"}
+{"cbo": "252720", "curto": "Analista de projetos logísticos"}
+{"cbo": "252725", "curto": "Analista de estoque"}
+{"cbo": "231105", "curto": "Educação infantil (4 a 6 anos)"}
+{"cbo": "231110", "curto": "Educação infantil (0 a 3 anos)"}
+{"cbo": "231205", "curto": "Professor de EJA (1º ao 5º ano)"}
+{"cbo": "231210", "curto": "Professor do fundamental (1º ao 5º ano)"}
+{"cbo": "231305", "curto": "Professor de ciências exatas e naturais"}
+{"cbo": "231310", "curto": "Professor de artes no fundamental"}
+{"cbo": "231315", "curto": "Educação física no fundamental"}
+{"cbo": "231320", "curto": "Professor de geografia no fundamental"}
+{"cbo": "231325", "curto": "Professor de história no fundamental"}
+{"cbo": "231330", "curto": "Professor de idiomas no fundamental"}
+{"cbo": "231335", "curto": "Professor de português no fundamental"}
+{"cbo": "231340", "curto": "Professor de matemática no fundamental"}
+{"cbo": "232105", "curto": "Professor de artes no ensino médio"}
+{"cbo": "232110", "curto": "Professor de biologia no ensino médio"}
+{"cbo": "232115", "curto": "Professor de disciplinas pedagógicas"}
+{"cbo": "232120", "curto": "Educação física no ensino médio"}
+{"cbo": "232125", "curto": "Professor de filosofia no ensino médio"}
+{"cbo": "232130", "curto": "Professor de física no ensino médio"}
+{"cbo": "232135", "curto": "Professor de geografia no ensino médio"}
+{"cbo": "232140", "curto": "Professor de história no ensino médio"}
+{"cbo": "232145", "curto": "Professor de português no ensino médio"}
+{"cbo": "232150", "curto": "Professor de idiomas no ensino médio"}
+{"cbo": "232155", "curto": "Professor de matemática no ensino médio"}
+{"cbo": "232160", "curto": "Professor de psicologia no ensino médio"}
+{"cbo": "232165", "curto": "Professor de química no ensino médio"}
+{"cbo": "262215", "curto": "Diretor de programas de TV"}
+{"cbo": "262220", "curto": "Diretor teatral"}
+{"cbo": "262225", "curto": "Diretor de programação"}
+{"cbo": "262230", "curto": "Diretor de produção"}
+{"cbo": "262235", "curto": "Diretor artístico"}
+{"cbo": "262305", "curto": "Cenógrafo de carnaval e festas"}
+{"cbo": "262310", "curto": "Cenógrafo de cinema"}
+{"cbo": "262315", "curto": "Cenógrafo de eventos"}
+{"cbo": "262320", "curto": "Cenógrafo de teatro"}
+{"cbo": "262325", "curto": "Cenógrafo de TV"}
+{"cbo": "262330", "curto": "Diretor de arte"}
+{"cbo": "262405", "curto": "Artista visual"}
+{"cbo": "262410", "curto": "Designer gráfico"}
+{"cbo": "262415", "curto": "Restaurador de bens culturais"}
+{"cbo": "262420", "curto": "Designer de produto"}
+{"cbo": "262425", "curto": "Designer de moda"}
+{"cbo": "262505", "curto": "Ator"}
+{"cbo": "262605", "curto": "Compositor"}
+{"cbo": "262610", "curto": "Músico arranjador"}
+{"cbo": "262615", "curto": "Músico regente"}
+{"cbo": "262620", "curto": "Musicólogo"}
+{"cbo": "262705", "curto": "Cantor"}
+{"cbo": "262710", "curto": "Instrumentista"}
+{"cbo": "262805", "curto": "Assistente de coreografia"}
+{"cbo": "262810", "curto": "Bailarino"}
